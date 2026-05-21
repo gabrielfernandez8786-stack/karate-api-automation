@@ -1,3 +1,4 @@
+[![Karate Framework](https://img.shields.io/badge/Karate-API%20Testing-blue.svg)](https://github.com/karatelabs/karate)
 ## 🏛️ Karate API Automation
 
 ## 📌 Descripción
